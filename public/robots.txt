@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.ambushcontractors.co.ke/sitemap.xml

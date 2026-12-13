@@ -1,0 +1,80 @@
+import { asset } from '../lib/asset'
+
+export const HERO_SLIDES = [
+  {
+    id: 1,
+    bgImage: asset('/images/hero-dusk.jpg'),
+    kicker: 'GENERAL CONTRACTOR — NATIONWIDE · KENYA',
+    kickerShort: 'GENERAL CONTRACTOR — NATIONWIDE',
+    segments: [
+      { text: 'WE BUILD ' },
+      { text: 'RESIDENTIAL ', muted: true },
+      { text: 'AND ' },
+      { text: 'COMMERCIAL ', muted: true },
+      { text: 'STRUCTURES THAT STAND UP TO ' },
+      { text: 'SCRUTINY, ', muted: true },
+      { text: 'TO ' },
+      { text: 'WEATHER, ', muted: true },
+      { text: 'AND TO THE ' },
+      { text: 'PROGRAMME ', muted: true },
+      { text: 'YOU SIGNED.' },
+    ],
+  },
+  {
+    id: 2,
+    bgImage: asset('/images/hero-2.jpg'),
+    kicker: 'FIXED-PRICE CONTRACTS & MILESTONE PAYMENTS',
+    kickerShort: 'FIXED-PRICE CONTRACTS',
+    segments: [
+      { text: 'ONE ' },
+      { text: 'SITE MANAGER, ', muted: true },
+      { text: 'ONE ' },
+      { text: 'CONTRACT, ', muted: true },
+      { text: 'ONE ' },
+      { text: 'FINAL ACCOUNT ', muted: true },
+      { text: 'THAT MATCHES THE NUMBER WE ' },
+      { text: 'QUOTED ', muted: true },
+      { text: 'BEFORE YOU ' },
+      { text: 'BROKE GROUND.', muted: true },
+    ],
+  },
+  {
+    id: 3,
+    bgImage: asset('/images/hero-3.jpg'),
+    kicker: 'RENOVATION, REFURBISHMENT & FIT-OUT',
+    kickerShort: 'RENOVATION & FIT-OUT',
+    segments: [
+      { text: 'WE REFURBISH ' },
+      { text: 'LIVE BUILDINGS ', muted: true },
+      { text: 'WITHOUT ' },
+      { text: 'STOPPING THE BUSINESS, ', muted: true },
+      { text: 'WORKING ' },
+      { text: 'NIGHTS ', muted: true },
+      { text: 'AND HANDING BACK EACH ' },
+      { text: 'FLOOR ', muted: true },
+      { text: 'CLEAN AND ' },
+      { text: 'CERTIFIED.', muted: true },
+    ],
+  },
+  {
+    id: 4,
+    bgImage: asset('/images/hero-4.jpg'),
+    kicker: 'NCA-1 REGISTERED · BUILDING COUNTRYWIDE',
+    kickerShort: 'NCA-1 REGISTERED',
+    segments: [
+      { text: 'FROM ' },
+      { text: 'GROUNDWORKS ', muted: true },
+      { text: 'TO ' },
+      { text: 'HANDOVER, ', muted: true },
+      { text: 'WE REPORT ' },
+      { text: 'PROGRESS ', muted: true },
+      { text: 'IN PHOTOS, COSTS AND ' },
+      { text: 'DATES ', muted: true },
+      { text: 'YOU CAN ' },
+      { text: 'VERIFY.', muted: true },
+    ],
+  },
+]
+
+export const HERO_PRIMARY_CTA = { label: 'Request a quote', to: '/contact' }
+export const HERO_SECONDARY_CTA = { label: 'View Projects', to: '/projects' }
